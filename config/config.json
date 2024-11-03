@@ -1,0 +1,23 @@
+{
+  "development": {
+    "username": "mysql",
+    "password": "bOvC9kdPhCbpKMhQZKDc54TCnAnIRGPec603TXrqjbXeJhnSYmyhI1Joei3g5LyD",
+    "database": "default",
+    "host": "38.45.71.124",
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "mysql",
+    "password": "bOvC9kdPhCbpKMhQZKDc54TCnAnIRGPec603TXrqjbXeJhnSYmyhI1Joei3g5LyD",
+    "database": "default",
+    "host": "38.45.71.124",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "mysql",
+    "password": "bOvC9kdPhCbpKMhQZKDc54TCnAnIRGPec603TXrqjbXeJhnSYmyhI1Joei3g5LyD",
+    "database": "default",
+    "host": "38.45.71.124",
+    "dialect": "mysql"
+  }
+}
